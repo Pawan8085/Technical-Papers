@@ -10,7 +10,7 @@ Both methods are used to check conditions in an array, but they return different
 ```javascript
 const numbers = [10, 20, 30, 40];
 
-console.log(numbers.some(num => num > 25));
+console.log(numbers.some(num => (num & 1) == 0));
 // true
 
 console.log(numbers.find(num => num > 25));
